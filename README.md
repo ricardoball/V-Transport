@@ -80,7 +80,7 @@ Para desinstalar, apague a pasta V-Transport. Seus veículos e mapas não são a
 | **F6** | Pedidos e carreira |
 | **Shift+N** | Navegador com o caminho |
 | **Ctrl+Shift+G** | Descer do veículo e voltar |
-| **F** | Subir na traseira do veículo e descer |
+| **F** | Subir por trás e descer, em vans e caminhões com entrada traseira |
 | **E** | Pegar e soltar a caixa |
 | **Q** | Escolher a posição da carga numa janela |
 
