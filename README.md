@@ -5,9 +5,11 @@
   </picture>
 </p>
 
-<p align="center"><b>Entregas e bagagens para o OMSI 2.</b><br>Aceite pedidos, carregue o veículo com as próprias mãos e entregue no prazo.</p>
+<p align="center"><b>Entregas e bagagens para o openOMSI.</b><br>Aceite pedidos, carregue o veículo com as próprias mãos e entregue no prazo.</p>
 
 <p align="center"><a href="../../releases/latest"><b>⬇ Baixar o V-Transport</b></a></p>
+
+> **Atenção: não roda no OMSI 2 original.** O V-Transport funciona no openOMSI, que já vem junto no download. Você só precisa ter o OMSI 2 instalado, porque os mapas e os veículos vêm dele.
 
 > **Versão de teste.** Se encontrar um problema, conte o que aconteceu, com o nome do mapa e do veículo.
 
@@ -33,7 +35,8 @@ Ao iniciar, o jogo pergunta como você quer jogar:
 ## O que precisa
 
 - Windows 64 bits
-- **OMSI 2 instalado.** Este pacote não traz mapas nem ônibus: ele usa os seus
+- **OMSI 2 instalado**, só para usar os mapas e os veículos dele. Este pacote não traz nenhum
+- Não precisa baixar o openOMSI: ele já vem junto
 
 ## Como instalar
 
@@ -43,7 +46,7 @@ Ao iniciar, o jogo pergunta como você quer jogar:
 
 O Windows pode avisar que o arquivo é desconhecido, porque ele não tem assinatura digital. Baixe somente por esta página.
 
-Se você já usa o openOMSI, ele não é alterado: o V-Transport fica na pasta dele.
+Se você já usa o openOMSI, ele não é alterado: o V-Transport fica em outra pasta, separado.
 
 ## Teclas principais
 
