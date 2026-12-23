@@ -53,6 +53,7 @@ Ao iniciar, o jogo pergunta como você quer jogar:
 - **Você carrega tudo:** desce do veículo, pega a caixa, escolhe onde ela vai e guarda.
 - **A carga sente a viagem:** freada forte, curva rápida e batida causam dano.
 - **Carga especial:** geladeiras, armários e outros volumes de até 2,20 m, levados no carrinho.
+- **Meus locais:** marque no mapa os seus lugares de retirada e de entrega, dê um nome e compartilhe com quem joga no mesmo mapa. Os pedidos deles aparecem junto com os aleatórios.
 - **Use os seus veículos:** ônibus, vans e caminhões que você já tem no openOMSI.
 
 ## O que precisa
@@ -67,7 +68,7 @@ Ao iniciar, o jogo pergunta como você quer jogar:
 2. Dê dois cliques em **Jogar V-Transport.cmd**.
 3. Na primeira vez, ele procura o seu openOMSI sozinho. Se não achar, abre uma janela para você escolher a pasta dele: a que tem **openomsi.exe**, **Vehicles** e **maps**.
 
-Depois é só abrir sempre pelo **Jogar V-Transport.cmd**.
+Na primeira vez, ele também cria o atalho **V-Transport** na pasta. Depois é só abrir por ele.
 
 O Windows pode avisar que o arquivo é desconhecido, porque ele não tem assinatura digital. Baixe somente por esta página.
 
