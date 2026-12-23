@@ -27,7 +27,10 @@ O V-Transport é uma versão enxuta do openOMSI, só com o programa das entregas
 
 > **Versão de teste.** Se encontrar um problema, [deixe um comentário](https://vbus.opcaonovare.com.br/vtransport.php#comentarios) com o nome do mapa e do veículo.
 
-<!-- VIDEO: colocar aqui o link do vídeo -->
+## Vídeo
+
+<p align="center"><a href="https://youtu.be/PaSzXJc98cM"><img src="imagens/capa-youtube.jpg" alt="Assistir ao vídeo do V-Transport no YouTube" width="720"></a><br><a href="https://youtu.be/PaSzXJc98cM"><b>▶ Assistir ao vídeo</b></a></p>
+
 ## Imagens
 
 | | |
