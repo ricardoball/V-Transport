@@ -25,10 +25,16 @@ O V-Transport é uma versão enxuta do openOMSI, só com o programa das entregas
 - **Instalou um veículo ou mapa novo no seu openOMSI?** Ele aparece no V-Transport também.
 - **Os plugins do seu openOMSI não são carregados** no V-Transport.
 
-> **Versão de teste.** Se encontrar um problema, conte o que aconteceu, com o nome do mapa e do veículo.
+> **Versão de teste.** Se encontrar um problema, [deixe um comentário](https://vbus.opcaonovare.com.br/vtransport.php#comentarios) com o nome do mapa e do veículo.
 
 <!-- VIDEO: colocar aqui o link do vídeo -->
-<!-- PRINTS: colocar aqui as imagens, da pasta imagens -->
+## Imagens
+
+| | |
+|:---:|:---:|
+| <img src="imagens/carga-especial.jpg" alt="Carga especial no carrinho"><br>Carga especial no carrinho | <img src="imagens/dentro-da-van.jpg" alt="Escolhendo o lugar da caixa"><br>Escolhendo o lugar da caixa |
+| <img src="imagens/baliza.jpg" alt="Prova de baliza"><br>Prova de baliza | <img src="imagens/malas-no-ponto.jpg" alt="Malas no ponto de ônibus"><br>Malas no ponto de ônibus |
+| <img src="imagens/bagageiro.jpg" alt="Posições do bagageiro"><br>Posições do bagageiro | <img src="imagens/carrinho-no-bau.jpg" alt="Direto para o baú"><br>Direto para o baú |
 
 ## O que dá para fazer
 
@@ -71,6 +77,7 @@ Para desinstalar, apague a pasta V-Transport. Seus veículos e mapas não são a
 | **F6** | Pedidos e carreira |
 | **Shift+N** | Navegador com o caminho |
 | **Ctrl+Shift+G** | Descer do veículo e voltar |
+| **F** | Subir na traseira do veículo e descer |
 | **E** | Pegar e soltar a caixa |
 | **Q** | Escolher a posição da carga numa janela |
 
