@@ -1,6 +1,23 @@
 # Carreira e provas
 
-No modo **Entregas**, todo motorista novo começa como **Aprendiz**. Para começar a receber, ele precisa passar na prova inicial.
+Ao iniciar, o celular pergunta: **Sandbox** (tudo liberado, sem dinheiro e sem nível) ou **Carreira**. Esta página explica a Carreira.
+
+Em Carreira, use **Continuar** para abrir a última empresa escolhida, **Carregar carreira** para escolher uma salva ou **Nova carreira** para criar outra com o nome da empresa. Você pode voltar à escolha inicial pelo botão **Escolher como jogar** no celular, depois de terminar as atividades em andamento.
+
+## O seu veículo
+
+- Só um **veículo seu** dá dinheiro. Entre nele no jogo e abra **Meu veículo**, no celular, para ver o preço e comprar.
+- Sem dinheiro, o banco empresta **R$ 4.000** e você devolve R$ 4.400. **Metade de cada trabalho** abate a dívida, sem data marcada.
+- O mesmo veículo pode ser comprado batido e sujo, bem cuidado ou novo. Depois de quitar a dívida, também dá para financiar.
+- **Combustível, lavagem e conserto** são pagos. O litro custa mais longe de um posto.
+- **Licença do V-Ruber:** R$ 150 a cada 30 corridas. A carreira já começa com uma.
+- **Certificação e seguro de carga especial:** R$ 400 a cada 10 cargas, pagos antes da primeira.
+- **Finanças** mostra o que entrou e saiu, e tem um empréstimo rápido para um aperto.
+- Bateu feio e não chega à oficina? O **Reparar** do menu do jogo funciona em qualquer lugar e é cobrado.
+
+**Já jogava antes?** Suas carreiras são preservadas como **Empresa 1** e, se houver uma segunda, **Empresa 2**. Na primeira abertura, a sugestão é a primeira; depois o jogo lembra a última escolhida. Você pode usar **Carregar carreira** para escolher outra.
+
+Nas **Entregas**, todo motorista novo começa como **Aprendiz**. Para começar a receber, ele precisa passar na prova inicial.
 
 ## Aprendiz
 
@@ -10,7 +27,7 @@ No modo **Entregas**, todo motorista novo começa como **Aprendiz**. Para começ
 
 O modo **Viagem com malas** não tem prova: a bagagem dos passageiros é paga desde o começo.
 
-Quem quer só entregar, sem carreira, escolhe **Entregas livres**: tudo liberado, sem provas e sem prazo. Nada ali conta para dinheiro, reputação ou nível.
+Quem quer só entregar, sem carreira, escolhe o **Sandbox**: tudo liberado, sem provas e sem prazo.
 
 ## Os níveis
 
@@ -27,7 +44,7 @@ A reputação sobe com entregas no prazo e sem dano. Ela cai com atraso, caixa r
 
 ## Carga especial
 
-A partir do nível **Experiente** aparecem pedidos de **carga especial**: de 8 a 12 volumes, quase todos com 1,90 a 2,20 m de altura (geladeira, armário, guarda-roupa, freezer e caixa grande). Eles pagam bem mais. Nas **Entregas livres**, aparecem desde o começo.
+A partir do nível **Experiente** aparecem pedidos de **carga especial**: de 8 a 12 volumes, quase todos com 1,90 a 2,20 m de altura (geladeira, armário, guarda-roupa, freezer e caixa grande). Eles pagam bem mais. No **Sandbox**, aparecem desde o começo.
 
 1. Aponte para o volume e aperte **E**. Ele vai para o carrinho, um por vez.
 2. Leve o carrinho até o veículo.
@@ -40,7 +57,7 @@ Recomendamos um caminhão baú ou um caminhão aberto. O jogo não obriga: a esc
 
 1. Escolha o veículo que quiser. A vaga é montada **na medida dele**. Veículo articulado ou com reboque não serve para a prova.
 2. Pare num lugar **aberto e plano**, sem postes. Na baliza, a vaga aparece à direita e à frente; na vaga de ré, atrás do veículo.
-3. Sentado ao volante, abra o **F6**, aba **Carreira**, e clique em **Montar aqui**.
+3. Sentado ao volante, abra **Carreira** no celular (F6) e clique em **Montar aqui**.
 4. Na baliza, passe da vaga e entre nela de ré. Na vaga de ré, entre direto, de ré.
 5. Com o veículo **inteiro dentro da vaga e reto**, a marcação no chão fica verde. Pare e puxe o **freio de mão**.
 
@@ -57,7 +74,7 @@ Derrubar cones além do limite reprova. Para desistir, use o botão **Desistir**
 
 ## Como fazer a prova de entrega
 
-1. No **F6**, aba **Carreira**, clique em **Pedir**. O pedido entra na sua lista, marcado como os outros.
+1. Em **Carreira**, no celular (F6), clique em **Pedir**. O pedido entra na sua lista, marcado como os outros.
 2. Busque as caixas, guarde no veículo e entregue.
 3. O que conta é o **dano**: nenhuma caixa pode chegar acima do limite. Freadas fortes, curvas rápidas e batidas machucam a carga.
 

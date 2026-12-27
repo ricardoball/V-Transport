@@ -43,30 +43,46 @@ O V-Transport é uma versão enxuta do openOMSI, só com o programa das entregas
 
 ## O que dá para fazer
 
-Ao iniciar, o jogo pergunta como você quer jogar:
+Tudo passa por um **celular na tela** (F6). Ao iniciar, ele pergunta como você quer jogar:
 
-| Modo | Como é |
+| | Como é |
 |---|---|
-| **Entregas** | A carreira: níveis, provas, prazo, reputação e pagamento |
-| **Entregas livres** | Tudo liberado, sem provas e sem prazo |
+| **Sandbox** | Tudo liberado, sem dinheiro, sem custos e sem nível |
+| **Carreira** (nova) | Compre o seu veículo, trabalhe, suba de nível e pague os custos. Sem dinheiro, o banco empresta |
+
+Depois, escolha o trabalho, e troque quando quiser:
+
+| Trabalho | Como é |
+|---|---|
+| **Entregas** | Caixas e cargas especiais, com destino único ou vários |
 | **Viagem com malas** | Uma linha de ônibus com a bagagem dos passageiros |
-| **V-Ruber** (novo) | Motorista de aplicativo: chamadas no celular, passageiros e carreira própria |
-| **Somente jogar** | O jogo normal, sem entregas nem malas |
+| **V-Ruber** | Motorista de aplicativo: chamadas no celular e passageiros |
+| **Só dirigir** | O jogo normal, sem entregas nem malas |
 
 - **Você carrega tudo:** desce do veículo, pega a caixa, escolhe onde ela vai e guarda.
 - **A carga sente a viagem:** freada forte, curva rápida e batida causam dano.
 - **Carga especial:** geladeiras, armários e outros volumes de até 2,20 m, levados no carrinho.
-- **Meus locais:** marque no mapa os seus lugares de retirada e de entrega, dê um nome e compartilhe com quem joga no mesmo mapa. Os pedidos deles aparecem junto com os aleatórios.
+- **Cintas:** em carroceria aberta, amarre a carga. Solta, ela pode cair na estrada.
+- **Meus locais:** marque os seus lugares de retirada e de entrega. Cada um ganha uma tenda com balcão, fretes, nota fiscal e assinatura. Dá para compartilhar com quem joga no mesmo mapa.
 - **Use os seus veículos:** ônibus, vans e caminhões que você já tem no openOMSI.
 
 ### V-Ruber: motorista de aplicativo
 
-- **Celular na tela:** receba a chamada, veja o valor e o perfil do passageiro, e siga pelo GPS.
+- **No celular:** receba a chamada, veja o valor e o perfil do passageiro, e siga pelo GPS. A próxima corrida pode tocar antes de a atual terminar.
 - **Passageiros com perfil:** tranquilo, exigente, com pressa, conversador ou idoso. Os conversadores fazem perguntas, e você responde pelo celular.
 - **Conforto:** freada brusca, curva rápida, guia e batida baixam as estrelas e a gorjeta.
 - **Contratos:** clientes fixos, com bônus ao completar.
-- **Lava-jato e oficina:** carro sujo ou batido incomoda o passageiro. Vá até o lugar, desça e pague no balcão.
+- **Paradas no caminho:** o passageiro desce, resolve o assunto dele e volta para o carro.
 - **Qualquer veículo:** nos homologados o passageiro abre a porta sozinho; nos outros, você abre e fecha.
+
+### Carreira: do zero ao próprio veículo
+
+- **Carreiras por empresa:** crie uma com o nome que quiser, carregue uma salva ou continue a última escolhida. As carreiras antigas são preservadas.
+- **Comece com um empréstimo** e compre o veículo que quiser entre os que você já tem no jogo. Só o seu próprio veículo dá dinheiro.
+- **Metade de cada trabalho abate a dívida**, até quitar.
+- **Custos de verdade:** combustível, licenças, lavagem e conserto.
+- **Finanças** no celular: tudo o que entrou e saiu.
+- **Lava-jato, oficina e posto** funcionam em qualquer modo. No Sandbox, de graça.
 
 ## O que precisa
 
@@ -90,13 +106,13 @@ Para desinstalar, apague a pasta V-Transport. Seus veículos e mapas não são a
 
 | Tecla | O que faz |
 |---|---|
-| **F6** | Pedidos e carreira |
+| **F6** | Mostrar e esconder o celular |
 | **Shift+N** | Navegador com o caminho |
-| **F8** | Ligar e desligar o celular do V-Ruber |
 | **Ctrl+Shift+G** | Descer do veículo e voltar |
 | **F** | Subir por trás e descer, em vans e caminhões com entrada traseira |
 | **E** | Pegar e soltar a caixa |
 | **Q** | Escolher a posição da carga numa janela |
+| **Shift+F12** | Foto da tela com o celular e os painéis |
 
 Os níveis e as provas estão explicados em [Carreira e provas](AJUDA-CARREIRA.md).
 
