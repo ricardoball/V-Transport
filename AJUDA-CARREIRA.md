@@ -2,17 +2,22 @@
 
 Ao iniciar, o celular pergunta: **Sandbox** (tudo liberado, sem dinheiro e sem nível) ou **Carreira**. Esta página explica a Carreira.
 
-Em Carreira, use **Continuar** para abrir a última empresa escolhida, **Carregar carreira** para escolher uma salva ou **Nova carreira** para criar outra com o nome da empresa. Você pode voltar à escolha inicial pelo botão **Escolher como jogar** no celular, depois de terminar as atividades em andamento.
+Em Carreira, use **Continuar** para abrir a última empresa escolhida, **Carregar carreira** para escolher uma salva ou **Nova carreira** para criar outra com o nome da empresa. Você pode voltar à escolha inicial pelo **botão da casinha**, na tela inicial do celular, depois de terminar as atividades em andamento.
 
 ## O seu veículo
 
-- Só um **veículo seu** dá dinheiro. Entre nele no jogo e abra **Meu veículo**, no celular, para ver o preço e comprar.
-- Sem dinheiro, o banco empresta **R$ 4.000** e você devolve R$ 4.400. **Metade de cada trabalho** abate a dívida, sem data marcada.
-- O mesmo veículo pode ser comprado batido e sujo, bem cuidado ou novo. Depois de quitar a dívida, também dá para financiar.
+- Ao criar a Carreira, um assistente no celular ajuda você a **alugar ou comprar** o primeiro veículo.
+- **Alugar:** trabalhe sem comprar. O aluguel é 30% do que você ganhar em cada trabalho.
+- **Comprar:** o preço depende do tipo e do ano. O primeiro pode ser financiado sem entrada, em 60 parcelas, uma a cada 5 trabalhos.
+- **Concessionária:** escolha entre os veículos que você já tem instalados.
+- **Três bancos** emprestam, cada um com o seu limite e os seus juros, em 10, 20 ou 30 parcelas.
+- Se as parcelas atrasadas chegarem à metade da dívida contratada, o banco desconta tudo do saldo. O celular avisa antes.
+- Com o saldo negativo, há **crédito do governo** sem juros. Sem saída, a **falência** permite recomeçar com um veículo alugado.
+- **Multas** por sinal vermelho e excesso de velocidade podem ser desligadas nos Ajustes.
 - **Combustível, lavagem e conserto** são pagos. O litro custa mais longe de um posto.
 - **Licença do V-Ruber:** R$ 150 a cada 30 corridas. A carreira já começa com uma.
 - **Certificação e seguro de carga especial:** R$ 400 a cada 10 cargas, pagos antes da primeira.
-- **Finanças** mostra o que entrou e saiu, e tem um empréstimo rápido para um aperto.
+- **Finanças** mostra o que entrou e saiu.
 - Bateu feio e não chega à oficina? O **Reparar** do menu do jogo funciona em qualquer lugar e é cobrado.
 
 **Já jogava antes?** Suas carreiras são preservadas como **Empresa 1** e, se houver uma segunda, **Empresa 2**. Na primeira abertura, a sugestão é a primeira; depois o jogo lembra a última escolhida. Você pode usar **Carregar carreira** para escolher outra.

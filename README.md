@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Entregas, bagagens e corridas para o openOMSI.</b><br>Carregue o veículo com as próprias mãos ou trabalhe como motorista de aplicativo.</p>
+<p align="center"><b>Entregas, corridas, guincho e carro da pamonha para o openOMSI.</b><br>Carregue o veículo com as próprias mãos, socorra quem quebrou ou venda pelo bairro.</p>
 
 <p align="center"><a href="../../releases/latest"><b>⬇ Baixar o V-Transport</b></a></p>
 
@@ -25,11 +25,11 @@ O V-Transport é uma versão enxuta do openOMSI, só com o programa das entregas
 - **Instalou um veículo ou mapa novo no seu openOMSI?** Ele aparece no V-Transport também.
 - **Os plugins do seu openOMSI não são carregados** no V-Transport.
 
-> **Versão de teste.** Se encontrar um problema, [deixe um comentário](https://vbus.opcaonovare.com.br/vtransport.php#comentarios) com o nome do mapa e do veículo.
+> Encontrou um problema? [Conte no fórum](https://vbus.opcaonovare.com.br/vtransport-forum.php), com o nome do mapa e do veículo. Veja também as [novidades da 1.2.0](https://vbus.opcaonovare.com.br/vtransport-novidades.php).
 
 ## Vídeo
 
-<p align="center"><a href="https://youtu.be/PaSzXJc98cM"><img src="imagens/capa-youtube.jpg" alt="Assistir ao vídeo do V-Transport no YouTube" width="720"></a><br><a href="https://youtu.be/PaSzXJc98cM"><b>▶ Assistir ao vídeo</b></a></p>
+<p align="center"><a href="https://youtu.be/hwcqr0Oda0M"><img src="imagens/capa-youtube-1.2.0.jpg" alt="Assistir ao vídeo da versão 1.2.0 no YouTube" width="720"></a><br><a href="https://youtu.be/hwcqr0Oda0M"><b>▶ Assistir ao vídeo</b></a></p>
 
 ## Imagens
 
@@ -48,7 +48,8 @@ Tudo passa por um **celular na tela** (F6). Ao iniciar, ele pergunta como você 
 | | Como é |
 |---|---|
 | **Sandbox** | Tudo liberado, sem dinheiro, sem custos e sem nível |
-| **Carreira** (nova) | Compre o seu veículo, trabalhe, suba de nível e pague os custos. Sem dinheiro, o banco empresta |
+| **Carreira** | Alugue ou compre o seu veículo, trabalhe, suba de nível e pague os custos |
+| **Só dirigir** | O jogo normal, sem trabalhos |
 
 Depois, escolha o trabalho, e troque quando quiser:
 
@@ -57,7 +58,8 @@ Depois, escolha o trabalho, e troque quando quiser:
 | **Entregas** | Caixas e cargas especiais, com destino único ou vários |
 | **Viagem com malas** | Uma linha de ônibus com a bagagem dos passageiros |
 | **V-Ruber** | Motorista de aplicativo: chamadas no celular e passageiros |
-| **Só dirigir** | O jogo normal, sem entregas nem malas |
+| **Guincho** | Socorra o veículo quebrado e leve para a oficina |
+| **Carro da pamonha** | Busque na cozinha, rode devagar e venda a pé, na mesinha |
 
 - **Você carrega tudo:** desce do veículo, pega a caixa, escolhe onde ela vai e guarda.
 - **A carga sente a viagem:** freada forte, curva rápida e batida causam dano.
@@ -65,6 +67,9 @@ Depois, escolha o trabalho, e troque quando quiser:
 - **Cintas:** em carroceria aberta, amarre a carga. Solta, ela pode cair na estrada.
 - **Meus locais:** marque os seus lugares de retirada e de entrega. Cada um ganha uma tenda com balcão, fretes, nota fiscal e assinatura. Dá para compartilhar com quem joga no mesmo mapa.
 - **Use os seus veículos:** ônibus, vans e caminhões que você já tem no openOMSI.
+- **Homologar veículo:** o celular testa se ele serve para o V-Ruber ou para o guincho.
+- **Máquinas:** cones, empilhadeira e munck, em caminhões preparados para o V-Transport.
+- **Multiplayer entre colegas (em teste):** um jogador atende o outro no mesmo mapa.
 
 ### V-Ruber: motorista de aplicativo
 
@@ -78,8 +83,9 @@ Depois, escolha o trabalho, e troque quando quiser:
 ### Carreira: do zero ao próprio veículo
 
 - **Carreiras por empresa:** crie uma com o nome que quiser, carregue uma salva ou continue a última escolhida. As carreiras antigas são preservadas.
-- **Comece com um empréstimo** e compre o veículo que quiser entre os que você já tem no jogo. Só o seu próprio veículo dá dinheiro.
-- **Metade de cada trabalho abate a dívida**, até quitar.
+- **Comece alugando ou comprando.** Um assistente no celular ajuda. O aluguel é 30% de cada trabalho.
+- **Compre financiado:** o primeiro veículo sai sem entrada, em 60 parcelas, com preço por tipo e ano.
+- **Bancos, multas e acidentes** fazem parte. As multas podem ser desligadas.
 - **Custos de verdade:** combustível, licenças, lavagem e conserto.
 - **Finanças** no celular: tudo o que entrou e saiu.
 - **Lava-jato, oficina e posto** funcionam em qualquer modo. No Sandbox, de graça.
